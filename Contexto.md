@@ -1,0 +1,8 @@
+## Problemática
+A lo largo de los años, los incendios han aumentado su intensidad en varios sectores del país, en muchos casos, porque no se tienen las medidas de seguridad necesarias para contraatacar estos problemas; y en esto va encaminado el proyecto, poder hacer un detector de fuego que sea capaz de detectar rápidamente el fuego que se esté presentando ya sea en una casa, en un establecimiento, edificios, etc. Y así mismo, que este emita una alarma de alerta que permita poder controlar la situación mucho más rápido para evitar mayores desastres.
+Si en el incendio presentado durante el mes de julio del 2024 en la zona del San Victorino, hubiera la presencia de estos sistemas de detección de fuego, el incidente pudo haber tenido mucha menor repercusión y los daños y pérdidas hubieron sido más reducidas.
+Las personas consideran costoso adquirir estos aparatos, ya que tampoco lo consideran muy necesario, por esto también se busca dentro de la finalidad del proyecto que sea asequible para cualquier persona y así mismo poder brindar la mejor calidad de uso y garantía de que es un elemento que puede ser de una gran ayuda en situaciones de emergencia
+## Objetivos
+Generar una alternativa que ayude a prevenir posibles incendios que puedan producirse de maneras inesperadas en espacios cerrados. Para esto, se brindan señales que ayudan a la correcta detección de humo y facilitan la labor de los bomberos para apagar/prevenir incendios. De esta forma, se ayudaría a evitar desastres de grandes magnitudes en las ciudades, y se ayuda a preservar de mejor forma la vida en los alrededores de donde se ubique el producto.
+## Alcance
+## Cronograma
