@@ -9,15 +9,15 @@
 
 * Este prototipo representa un paso importante en la implementación de tecnologías accesibles para la seguridad contra incendios. Su desarrollo y mejora continua pueden contribuir significativamente a la prevención de desastres y la protección de la vida y el patrimonio.
 ## Recomendaciones para trabajos futuros
-Mejora en la detección y reducción de falsas alarmas: Se recomienda optimizar los algoritmos de detección, implementando técnicas de inteligencia artificial o filtros avanzados que permitan diferenciar entre falsas alarmas y situaciones de riesgo reales.
+*Se recomienda optimizar los algoritmos de detección que permitan diferenciar entre falsas alarmas y situaciones de riesgo reales.
 
-Integración con otros sistemas de seguridad: Explorar la posibilidad de conectar el detector con sistemas de domótica, cámaras de seguridad o redes de sensores más amplias para mejorar la respuesta ante emergencias.
+* Integración con otros sistemas de seguridad: Explorar la posibilidad de conectar el detector con cámaras de seguridad o redes de sensores más amplias para mejorar la respuesta ante emergencias.
 
-Optimización del consumo energético: Diseñar versiones con mayor eficiencia energética, incluyendo la posibilidad de operar con paneles solares o baterías de mayor duración para garantizar su funcionamiento en todo momento.
+* Optimización del consumo energético: Diseñar versiones con mayor eficiencia energética, incluyendo la posibilidad de operar con paneles solares o baterías de mayor duración para garantizar su funcionamiento en todo momento.
 
-Ampliación de canales de notificación: Incorporar nuevas opciones de alerta como mensajes SMS, notificaciones vía Bluetooth o integración con asistentes virtuales para facilitar la difusión de la alarma en diferentes dispositivos.
+* Ampliación de canales de notificación: Incorporar nuevas opciones de alerta como mensajes SMS, notificaciones vía Bluetooth o integración con asistentes virtuales para facilitar la difusión de la alarma en diferentes dispositivos.
 
-Pruebas en distintos entornos: Realizar pruebas en ambientes con distintas condiciones de temperatura, humedad y ventilación para mejorar la adaptabilidad del sistema y asegurar su correcto funcionamiento en cualquier entorno.
+* Pruebas en distintos entornos: Realizar pruebas en ambientes con distintas condiciones de temperatura, humedad y ventilación para mejorar la adaptabilidad del sistema y asegurar su correcto funcionamiento en cualquier entorno.
 
-Desarrollo de una aplicación móvil: Crear una aplicación intuitiva que permita a los usuarios monitorear el estado del sistema, recibir alertas en tiempo real y realizar pruebas de funcionalidad del dispositivo de manera remota.
+* Se sugiere que los integrantes que fortalezcan sus conocimientos en áreas clave como programación, diseño de circuitos e impresión 3D para hacer el proyecto aún más innovador y eficiente.
 ## Referencias
