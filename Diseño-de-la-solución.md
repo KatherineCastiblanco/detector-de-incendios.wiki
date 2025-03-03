@@ -17,6 +17,6 @@ Seleccionar componentes electrónicos de bajo impacto ambiental.
 Desarrollar una opción para alimentación con energía solar, permitiendo que el dispositivo funcione con paneles pequeños en lugar de depender únicamente de baterías o corriente eléctrica.
 #### 3. Reciclaje y disposición responsable de componentes
 Diseñar el dispositivo de manera modular, permitiendo el reemplazo de partes sin necesidad de desechar todo el sistema.
-### 4. Concienciación y educación ambiental
+#### 4. Concienciación y educación ambiental
 Fomentar la importancia del consumo responsable de dispositivos tecnológicos y la correcta gestión de residuos electrónicos.
 
