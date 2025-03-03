@@ -14,6 +14,8 @@ Uno de los principales objetivos es hacer que este dispositivo sea económicamen
 
 Con este proyecto, se busca no solo mejorar la seguridad en espacios cerrados, sino también fomentar una mayor conciencia sobre la importancia de contar con sistemas de prevención de incendios, promoviendo el uso de tecnología accesible para la protección de vidas y bienes.
 ## Palabras Clave:
+Detector de incendios, Prevención, Sensores, ESP32, Alarma, Respuesta temprana, Accesibilidad, Reducción de riesgos, Sistema de alerta temprana
 ## Poster:
+![Screenshot_20250303_095407_ReadEra](https://github.com/user-attachments/assets/522042b1-0742-4c44-9001-e752092288eb)
 ## Banner:
 ## Video:
