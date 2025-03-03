@@ -9,14 +9,11 @@
 ### Impactos Negativos:
 * Consumo de materiales electrónicos: La fabricación del dispositivo requiere componentes electrónicos como sensores, microcontroladores y baterías, los cuales pueden generar residuos electrónicos si no se manejan adecuadamente.
 * Desperdicio de dispositivos desechados: Si el sistema no cuenta con un plan de reciclaje o reutilización, podría contribuir al problema de acumulación de desechos electrónicos.
-Acciones Propuestas de Mitigación
-Para minimizar los impactos ambientales negativos, se pueden implementar las siguientes estrategias:
-
-✅ 1. Uso de materiales reciclables y sostenibles
-
+### Acciones Propuestas de Mitigación
+#### 1. Uso de materiales reciclables y sostenibles
 Fomentar el uso de carcasas fabricadas con plásticos reciclados o biodegradables.
-Seleccionar componentes electrónicos de bajo impacto ambiental, priorizando aquellos con certificaciones ecológicas.
-✅ 2. Optimización del consumo energético
+Seleccionar componentes electrónicos de bajo impacto ambiental.
+#### 2. Optimización del consumo energético
 
 Implementar modos de ahorro de energía en el ESP32 para reducir el consumo cuando el sistema no detecte actividad sospechosa.
 Desarrollar una opción para alimentación con energía solar, permitiendo que el dispositivo funcione con paneles pequeños en lugar de depender únicamente de baterías o corriente eléctrica.
