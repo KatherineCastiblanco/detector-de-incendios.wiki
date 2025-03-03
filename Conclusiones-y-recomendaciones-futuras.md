@@ -9,7 +9,7 @@
 
 * Este prototipo representa un paso importante en la implementación de tecnologías accesibles para la seguridad contra incendios. Su desarrollo y mejora continua pueden contribuir significativamente a la prevención de desastres y la protección de la vida y el patrimonio.
 ## Recomendaciones para trabajos futuros
-*Se recomienda optimizar los algoritmos de detección que permitan diferenciar entre falsas alarmas y situaciones de riesgo reales.
+* Se recomienda optimizar los algoritmos de detección que permitan diferenciar entre falsas alarmas y situaciones de riesgo reales.
 
 * Integración con otros sistemas de seguridad: Explorar la posibilidad de conectar el detector con cámaras de seguridad o redes de sensores más amplias para mejorar la respuesta ante emergencias.
 
