@@ -1,0 +1,8 @@
+[Home](https://github.com/KatherineCastiblanco/detector-de-incendios/wiki)
+[2. Contexto](https://github.com/KatherineCastiblanco/detector-de-incendios/wiki/2.-Contexto)
+[3. Diseño de la solución](https://github.com/KatherineCastiblanco/detector-de-incendios/wiki/3.-Dise%C3%B1o-de-la-soluci%C3%B3n)
+[4. Diseño e implementación del case](https://github.com/KatherineCastiblanco/detector-de-incendios/wiki/4.-Dise%C3%B1o-e-implementaci%C3%B3n-del-case)
+[5. Diseño e implementación electrónica](https://github.com/KatherineCastiblanco/detector-de-incendios/wiki/5.-Dise%C3%B1o-e-implementaci%C3%B3n-electr%C3%B3nica)
+[6. Diseño e implementación de software](https://github.com/KatherineCastiblanco/detector-de-incendios/wiki/6.-Dise%C3%B1o-e-implementaci%C3%B3n-de-software)
+[7. Evidencias](https://github.com/KatherineCastiblanco/detector-de-incendios/wiki/7.-Evidencias)
+[8. Conclusiones y recomendaciones fut](https://github.com/KatherineCastiblanco/detector-de-incendios/wiki/8.-Conclusiones-y-recomendaciones-futuras)
