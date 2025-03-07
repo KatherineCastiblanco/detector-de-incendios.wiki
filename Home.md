@@ -18,4 +18,7 @@ Detector de incendios, Prevención, Sensores, ESP32, Alarma, Respuesta temprana,
 ## Poster:
 ![Screenshot_20250303_095407_ReadEra](https://github.com/user-attachments/assets/522042b1-0742-4c44-9001-e752092288eb)
 ## Banner:
+![image](https://github.com/user-attachments/assets/8286ffee-9408-4aca-9fab-34d2b89650e4)
+
 ## Video:
+[Video explicativo](https://youtu.be/-AU6eYO3htA?si=L0cVcXvtQeKt5li7)
