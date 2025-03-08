@@ -22,5 +22,7 @@ Detector de incendios, Prevención, Sensores, ESP32, Alarma, Respuesta temprana,
 
 ## Video:
 [Video explicativo](https://youtu.be/-AU6eYO3htA?si=L0cVcXvtQeKt5li7)
+
+
 [Video funcionamiento](https://youtu.be/WWORi-1Y6Ak)
 
